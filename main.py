@@ -40,7 +40,7 @@ async def read_root(request: Request):
 
 @app.post("/chat")
 async def chat(request: ChatRequest):
-    api_key = os.getenv("ZHIPU_API_KEY")
+    api_key = os.environ.get("ZHIPU_API_KEY")
     if not api_key:
         raise HTTPException(status_code=500, detail="服务器配置错误：API密钥未设置。")
 
