@@ -1,8 +1,6 @@
     fastapi
     uvicorn[standard]
-    openai
     python-dotenv
     jinja2
-    websockets
     zhipuai
     
